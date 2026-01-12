@@ -1,0 +1,23 @@
+Performance & Efficiency Evaluation
+Input file: data/input.txt
+Input size (bytes): 32
+
+Entropy H (bits/symbol): 3.983459
+Huffman avg length (bits/symbol): 4.031250
+Arithmetic avg length (bits/symbol): 4.031250
+
+Huffman total bits: 129
+Arithmetic total bits: 129
+Arithmetic payload bytes: 17
+
+Correctness (decode==input): PASS
+
+Runtime (microseconds):
+  Entropy: 48
+  Huffman: 49
+  Arithmetic encode: 16
+  Arithmetic decode: 30
+
+Memory (RSS bytes):
+  Before: 1114112
+  After:  1163264

@@ -1,0 +1,26 @@
+Performance & Efficiency Evaluation (Static Arithmetic Coding)
+Input file: data/medium.bin
+Input size (bytes): 50000
+Compressed size (bytes): 49979
+Compression ratio (compressed/input): 0.999580
+
+Entropy H (bits/symbol): 7.996585
+Huffman avg length (bits/symbol): 8.000000
+Arithmetic avg length (bits/symbol): 7.996620
+
+Huffman total bits: 400000
+Arithmetic total bits: 399831
+Arithmetic payload bytes: 49979
+
+Correctness (decode==input): PASS
+
+Runtime (microseconds):
+  Entropy: 211
+  Huffman: 461
+  Arithmetic encode: 12547
+  Arithmetic decode: 15199
+
+Memory (RSS bytes):
+  Before: 1261568
+  After:  1703936
+  Peak (sampled): 1703936

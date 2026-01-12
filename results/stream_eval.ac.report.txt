@@ -1,0 +1,26 @@
+Performance & Efficiency Evaluation (Adaptive Arithmetic Coding (Streaming))
+Input file: data/input.txt
+Input size (bytes): 32
+Compressed size (bytes): 60
+Compression ratio (compressed/input): 1.875000
+
+Entropy H (bits/symbol): 3.983459
+Huffman avg length (bits/symbol): 4.031250
+Arithmetic avg length (bits/symbol): 7.562500
+
+Huffman total bits: 129
+Arithmetic total bits: 242
+Arithmetic payload bytes: 31
+
+Correctness (decode==input): PASS
+
+Runtime (microseconds):
+  Entropy: 41
+  Huffman: 60
+  Arithmetic encode: 856
+  Arithmetic decode: 112
+
+Memory (RSS bytes):
+  Before: 1081344
+  After:  1245184
+  Peak (sampled): 1245184
