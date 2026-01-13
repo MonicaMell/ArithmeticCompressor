@@ -8,7 +8,7 @@ This project implements a complete lossless data compression system based on **a
 
 The compressor supports **static** and **adaptive** probability models, uses **integer-only interval arithmetic** with proper renormalization (E1/E2/E3), and provides a **streaming mode** that allows large files to be compressed and decompressed without loading them fully into memory.
 
-This project was developed as a senior-level academic project and is suitable both as a reference implementation of arithmetic coding and as a foundation for further experimentation in data compression.
+This project was developed as a senior-level academic project and is suitable both as a reference implementation of arithmetic coding and as a foundation for further experimentation in data compression. Read the full documentation in my report: https://docs.google.com/document/d/1F0SG7RKm7Coia5g5S69HAl8L-Gw6oZnUplmYcuqcvFo/edit?usp=sharing
 
 ---
 
